@@ -1,0 +1,7 @@
+.venv/
+data/
+mlflow/
+artifacts/*.joblib
+artifacts/*.pt
+__pycache__/
+*.log
